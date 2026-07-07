@@ -1,0 +1,289 @@
+```html
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ネパールへの旅 - ヒマラヤのふもとへ</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.7;
+}
+
+/* Header */
+header{
+    background:#b11226;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+/* Hero */
+.hero{
+    height:500px;
+    background:url("publicdomainq-0013158nsostd.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:relative;
+    color:white;
+    text-align:center;
+}
+
+.hero-content h2{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+}
+
+/* Main */
+main{
+    padding:50px 0;
+}
+
+section{
+    margin-bottom:50px;
+}
+
+section h2{
+    color:#b11226;
+    border-bottom:3px solid #b11226;
+    padding-bottom:10px;
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+/* Footer */
+footer{
+    background:#1b3d6d;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+header .container{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero-content h2{
+    font-size:32px;
+}
+
+.hero-content p{
+    font-size:17px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<div class="logo">Jason's Page</div>
+
+<nav>
+<ul>
+<li><a href="index.html">プロフィール</a></li>
+<li><a href="mycountry.html">私の国の紹介</a></li>
+<li><a href="myportfolio.html">ポートフォーリオ</a></li>
+<li><a href="#about">ネパールについて</a></li>
+<li><a href="#places">観光スポット</a></li>
+<li><a href="#food">グルメ</a></li>
+</ul>
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h2>世界最高峰の地、ヒマラヤへ</h2>
+<p>神々と自然が共存する、神秘の国ネパールの魅力を。</p>
+</div>
+
+</section>
+
+<main class="container">
+
+<section id="about">
+
+<h2>ネパールについて</h2>
+
+<div class="card">
+<p>
+ネパールは、北はヒマラヤ山脈、南は豊かな平原に囲まれた多民族・多言語国家です。
+世界最高峰のエベレストをはじめとする8000m級の山々が連なり、
+登山家やトレッカーの憧れの地となっています。
+</p>
+</div>
+
+</section>
+
+<section id="places">
+
+<h2>おすすめの観光スポット</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>カトマンズ</h3>
+<p>
+歴史的な寺院や彫刻が残る「屋根のない博物館」。
+活気あふれるネパールの首都です。
+</p>
+</div>
+
+<div class="card">
+<h3>ポカラ</h3>
+<p>
+美しいフェワ湖とアンナプルナ連峰の絶景が楽しめる
+人気のリゾート地です。
+</p>
+</div>
+
+<div class="card">
+<h3>ルンビニ</h3>
+<p>
+仏教の開祖・釈迦（ブッダ）が誕生した世界的な聖地です。
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="food">
+
+<h2>ネパールの味</h2>
+
+<div class="card">
+<h3>ダルバート (Dal Bhat)</h3>
+<p>
+ネパールの国民食。
+豆のスープ（ダル）とご飯（バート）、
+野菜やカレーなどがセットになった毎日食べられている料理です。
+</p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<p id="footer"></p>
+</footer>
+
+<script>
+document.getElementById("footer").innerHTML =
+"&copy; " + new Date().getFullYear() + " Nepal Discovery | Jason's Page";
+</script>
+
+</body>
+</html>
+```
+
+   
